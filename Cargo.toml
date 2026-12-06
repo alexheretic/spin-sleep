@@ -19,7 +19,7 @@ windows-sys = { version = "0.101", features = [
 ] }
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
 
 [features]
 # Controls certain tests that are not deterministic
