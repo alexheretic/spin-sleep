@@ -1,10 +1,10 @@
 use std::{mem, ops::Neg, ptr::null, sync::OnceLock, time::Duration};
 use windows_sys::Win32::{
     Foundation::{CloseHandle, FALSE},
-    Media::{timeBeginPeriod, timeEndPeriod, timeGetDevCaps, TIMECAPS, TIMERR_NOERROR},
+    Media::{TIMECAPS, TIMERR_NOERROR, timeBeginPeriod, timeEndPeriod, timeGetDevCaps},
     System::Threading::{
-        CreateWaitableTimerExW, SetWaitableTimer, WaitForSingleObject,
-        CREATE_WAITABLE_TIMER_HIGH_RESOLUTION, INFINITE, TIMER_ALL_ACCESS,
+        CREATE_WAITABLE_TIMER_HIGH_RESOLUTION, CreateWaitableTimerExW, INFINITE, SetWaitableTimer,
+        TIMER_ALL_ACCESS, WaitForSingleObject,
     },
 };
 

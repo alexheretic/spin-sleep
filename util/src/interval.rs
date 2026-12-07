@@ -94,7 +94,7 @@ impl Interval {
     ///
     /// # Example
     /// ```
-    /// use spin_sleep_util::{interval, MissedTickBehavior};
+    /// use spin_sleep_util::{MissedTickBehavior, interval};
     /// # use std::time::Duration;
     ///
     /// let i = interval(Duration::from_millis(20));
@@ -141,7 +141,7 @@ impl Interval {
     ///
     /// # Example
     /// ```
-    /// use spin_sleep_util::{interval, MissedTickBehavior};
+    /// use spin_sleep_util::{MissedTickBehavior, interval};
     /// # use std::time::Duration;
     ///
     /// let mut i = interval(Duration::from_millis(20));
@@ -156,7 +156,7 @@ impl Interval {
     ///
     /// # Example
     /// ```
-    /// use spin_sleep_util::{interval, MissedTickBehavior};
+    /// use spin_sleep_util::{MissedTickBehavior, interval};
     /// # use std::time::Duration;
     ///
     /// let i =
@@ -246,7 +246,7 @@ pub enum MissedTickBehavior {
     /// In code:
     ///
     /// ```no_run
-    /// use spin_sleep_util::{interval, MissedTickBehavior};
+    /// use spin_sleep_util::{MissedTickBehavior, interval};
     /// use std::time::Duration;
     /// # fn task_that_takes_200_millis() {}
     ///
@@ -301,7 +301,7 @@ pub enum MissedTickBehavior {
     /// In code:
     ///
     /// ```no_run
-    /// use spin_sleep_util::{interval, MissedTickBehavior};
+    /// use spin_sleep_util::{MissedTickBehavior, interval};
     /// use std::time::Duration;
     /// # fn task_that_takes_more_than_50_millis() {}
     ///
@@ -350,7 +350,7 @@ pub enum MissedTickBehavior {
     /// In code:
     ///
     /// ```no_run
-    /// use spin_sleep_util::{interval, MissedTickBehavior};
+    /// use spin_sleep_util::{MissedTickBehavior, interval};
     /// use std::time::Duration;
     /// # fn task_that_takes_75_millis() {}
     ///
