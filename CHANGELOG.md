@@ -1,4 +1,4 @@
-# Unreleased (1.3.4)
+# v1.3.4
 * Windows: Update _windows-sys_ to 0.101.
 * 
 # v1.3.3
